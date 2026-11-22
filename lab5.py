@@ -27,7 +27,7 @@ class Home():
     def __init__(self):
         self.pet = []
 
-        def add(self, pet):
+    def add(self, pet):
         self.pet.append(pet)
 
 
@@ -43,11 +43,7 @@ def are_friends(pets_array):
 
 
 def sort_by_age(pets_list):
-    return sorted(pets_list, key=lambda pet: pet.age)
-    return friends
-
-def sort_by_age(pets_list):
-    return sorted(pets_list, key=lambda pet:pet.age)
+    return sorted(pets_list, key=lambda pet: pet.age
   
 
 if __name__ == "__main__":
